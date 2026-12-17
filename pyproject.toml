@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cleanwhale-smm"
+version = "1.0.0"
+description = "Plan local campaigns, browse UGC creators with MCP and save private drafts for review."
+readme = "README.md"
+requires-python = ">=3.9"
+keywords = ["social-media", "mcp", "marketing", "sdk"]
+
+[project.urls]
+Documentation = "https://smm.cleanwhale.pl/docs/sdk/python"
+Repository = "https://github.com/ivanshyla/cleanwhale-smm"
+
+[tool.setuptools]
+py-modules = ["cleanwhale_social"]

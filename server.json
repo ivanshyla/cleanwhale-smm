@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "pl.cleanwhale.smm/publisher",
+  "title": "CleanWhale SMM+",
+  "version": "1.0.0",
+  "websiteUrl": "https://smm.cleanwhale.pl/docs/mcp",
+  "description": "Prepare local business posts and manage connected accounts with CleanWhale SMM+.",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://smm.cleanwhale.pl/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {api_key}",
+          "variables": {
+            "api_key": {
+              "isRequired": true,
+              "isSecret": true,
+              "description": "Workspace API key"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

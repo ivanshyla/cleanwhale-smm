@@ -1,0 +1,29 @@
+{
+  "name": "cleanwhale-smm",
+  "version": "1.0.0",
+  "description": "Plan local campaigns, browse UGC creators with MCP and save private drafts for review.",
+  "homepage": "https://smm.cleanwhale.pl/docs/sdk/node",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ivanshyla/cleanwhale-smm.git"
+  },
+  "type": "module",
+  "exports": "./cleanwhale_social.mjs",
+  "main": "./cleanwhale_social.mjs",
+  "files": [
+    "cleanwhale_social.mjs",
+    "example.mjs",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "social-media",
+    "mcp",
+    "marketing",
+    "sdk",
+    "content-creation"
+  ],
+  "license": "UNLICENSED"
+}
