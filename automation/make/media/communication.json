@@ -1,0 +1,8 @@
+{
+  "url": "/media",
+  "method": "GET",
+  "response": {
+    "iterate": "{{body.assets}}",
+    "output": "{{item}}"
+  }
+}

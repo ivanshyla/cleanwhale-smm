@@ -1,0 +1,16 @@
+{
+  "url": "/posts",
+  "method": "POST",
+  "type": "json",
+  "body": {
+    "masterText": "{{if(parameters.confirm; parameters.caption; emptystring)}}",
+    "publishNow": false,
+    "mediaIds": "{{ifempty(parameters.mediaIds; emptyarray)}}",
+    "firstComment": "{{parameters.firstComment}}",
+    "accountIds": "{{parameters.accountIds}}",
+    "scheduledAt": "{{formatDate(parameters.when; \"YYYY-MM-DDTHH:mm:ssZ\"; \"UTC\")}}"
+  },
+  "response": {
+    "output": "{{body.post}}"
+  }
+}

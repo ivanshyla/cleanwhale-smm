@@ -1,0 +1,43 @@
+{
+  "name": "CleanWhale SMM+ • List accounts",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendDataAPIKeyAuth",
+      "version": 3,
+      "parameters": {
+        "handleErrors": true,
+        "useNewZLibDeCompress": true
+      },
+      "mapper": {
+        "url": "https://smm.cleanwhale.pl/api/social-accounts",
+        "method": "get",
+        "parseResponse": true,
+        "headers": [],
+        "qs": [],
+        "followRedirect": false,
+        "followAllRedirects": false,
+        "rejectUnauthorized": true,
+        "gzip": true,
+        "timeout": "30"
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "List accounts"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "version": 1,
+    "instant": false,
+    "scenario": {
+      "maxErrors": 1,
+      "autoCommit": true,
+      "sequential": true,
+      "confidential": true
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://smm.cleanwhale.pl/api/social-accounts",
+  "method": "GET",
+  "headers": {
+    "Authorization": "Bearer {{parameters.apiKey}}"
+  },
+  "response": {
+    "valid": "{{statusCode === 200}}",
+    "error": {
+      "message": "Workspace authentication failed ({{statusCode}})"
+    }
+  },
+  "log": {
+    "sanitize": [
+      "request.headers.Authorization",
+      "request.headers.authorization"
+    ]
+  }
+}

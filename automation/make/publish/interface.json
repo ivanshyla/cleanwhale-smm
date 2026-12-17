@@ -1,0 +1,30 @@
+[
+  {
+    "name": "postId",
+    "label": "Post ID",
+    "type": "text"
+  },
+  {
+    "name": "status",
+    "label": "Status",
+    "type": "text"
+  },
+  {
+    "name": "ok",
+    "label": "Success",
+    "type": "boolean"
+  },
+  {
+    "name": "post",
+    "label": "Post",
+    "type": "collection"
+  },
+  {
+    "name": "results",
+    "label": "Results",
+    "type": "array",
+    "spec": {
+      "type": "collection"
+    }
+  }
+]

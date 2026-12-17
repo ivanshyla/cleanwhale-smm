@@ -1,0 +1,43 @@
+[
+  {
+    "name": "caption",
+    "label": "Caption",
+    "type": "text",
+    "required": true
+  },
+  {
+    "name": "mediaIds",
+    "label": "Media IDs",
+    "type": "array",
+    "spec": {
+      "type": "text"
+    }
+  },
+  {
+    "name": "firstComment",
+    "label": "First comment",
+    "type": "text"
+  },
+  {
+    "name": "accountIds",
+    "label": "Destination account IDs",
+    "type": "array",
+    "required": true,
+    "spec": {
+      "type": "text"
+    }
+  },
+  {
+    "name": "confirm",
+    "label": "Authorize delivery",
+    "type": "boolean",
+    "required": true,
+    "default": false
+  },
+  {
+    "name": "when",
+    "label": "Future publication time",
+    "type": "date",
+    "required": true
+  }
+]

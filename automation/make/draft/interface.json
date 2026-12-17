@@ -1,0 +1,22 @@
+[
+  {
+    "name": "id",
+    "label": "ID",
+    "type": "text"
+  },
+  {
+    "name": "master_text",
+    "label": "Caption",
+    "type": "text"
+  },
+  {
+    "name": "status",
+    "label": "Status",
+    "type": "text"
+  },
+  {
+    "name": "scheduled_at",
+    "label": "Scheduled time",
+    "type": "text"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "url": "/social-accounts",
+  "method": "GET",
+  "response": {
+    "iterate": "{{body.accounts}}",
+    "output": "{{item}}"
+  }
+}

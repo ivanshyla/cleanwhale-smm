@@ -1,0 +1,22 @@
+[
+  {
+    "name": "id",
+    "label": "ID",
+    "type": "text"
+  },
+  {
+    "name": "platform",
+    "label": "Platform",
+    "type": "text"
+  },
+  {
+    "name": "display_name",
+    "label": "Name",
+    "type": "text"
+  },
+  {
+    "name": "handle",
+    "label": "Handle",
+    "type": "text"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "n8n-nodes-cleanwhale-smm",
+  "version": "1.0.0",
+  "keywords": [
+    "n8n-community-node-package"
+  ],
+  "license": "UNLICENSED",
+  "description": "CleanWhale SMM+ publishing and workspace nodes",
+  "homepage": "https://smm.cleanwhale.pl/integrations/n8n",
+  "repository": "https://github.com/ivanshyla/cleanwhale-smm",
+  "files": [
+    "nodes",
+    "credentials"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "nodes": [
+      "nodes/CleanWhaleSmm.node.js"
+    ],
+    "credentials": [
+      "credentials/CleanWhaleSmmApi.credentials.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": ">=1.82.0"
+  }
+}

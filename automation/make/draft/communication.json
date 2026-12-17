@@ -1,0 +1,14 @@
+{
+  "url": "/posts",
+  "method": "POST",
+  "type": "json",
+  "body": {
+    "masterText": "{{parameters.caption}}",
+    "publishNow": false,
+    "mediaIds": "{{ifempty(parameters.mediaIds; emptyarray)}}",
+    "firstComment": "{{parameters.firstComment}}"
+  },
+  "response": {
+    "output": "{{body.post}}"
+  }
+}

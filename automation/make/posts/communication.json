@@ -1,0 +1,8 @@
+{
+  "url": "/posts",
+  "method": "GET",
+  "response": {
+    "iterate": "{{body.posts}}",
+    "output": "{{item}}"
+  }
+}

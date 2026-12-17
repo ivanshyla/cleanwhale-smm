@@ -1,0 +1,46 @@
+{
+  "name": "CleanWhale SMM+ • Create a draft",
+  "flow": [
+    {
+      "id": 1,
+      "module": "http:ActionSendDataAPIKeyAuth",
+      "version": 3,
+      "parameters": {
+        "handleErrors": true,
+        "useNewZLibDeCompress": true
+      },
+      "mapper": {
+        "url": "https://smm.cleanwhale.pl/api/posts",
+        "method": "post",
+        "parseResponse": true,
+        "headers": [],
+        "qs": [],
+        "followRedirect": false,
+        "followAllRedirects": false,
+        "rejectUnauthorized": true,
+        "gzip": true,
+        "timeout": "30",
+        "bodyType": "raw",
+        "contentType": "application/json",
+        "data": "{\"masterText\": \"Our weekend menu for review\", \"publishNow\": false}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Create a draft"
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "version": 1,
+    "instant": false,
+    "scenario": {
+      "maxErrors": 1,
+      "autoCommit": true,
+      "sequential": true,
+      "confidential": true
+    }
+  }
+}

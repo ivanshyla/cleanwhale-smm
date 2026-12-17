@@ -1,0 +1,17 @@
+[
+  {
+    "name": "id",
+    "label": "ID",
+    "type": "text"
+  },
+  {
+    "name": "public_url",
+    "label": "URL",
+    "type": "text"
+  },
+  {
+    "name": "mime_type",
+    "label": "MIME type",
+    "type": "text"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "name": "caption",
+    "label": "Caption",
+    "type": "text",
+    "required": true
+  },
+  {
+    "name": "mediaIds",
+    "label": "Media IDs",
+    "type": "array",
+    "spec": {
+      "type": "text"
+    }
+  },
+  {
+    "name": "firstComment",
+    "label": "First comment",
+    "type": "text"
+  }
+]

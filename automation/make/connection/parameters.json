@@ -1,0 +1,8 @@
+[
+  {
+    "name": "apiKey",
+    "label": "Workspace API key",
+    "type": "password",
+    "required": true
+  }
+]
